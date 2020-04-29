@@ -5,7 +5,7 @@ Profile server is an application that can server pages you want with minimum set
 * [Markdown Syntax](https://www.markdownguide.org/basic-syntax)
 * [Yaml Syntax](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)
 
-If you are familiar with this, head on to the Setting Up section to start using it.
+If you are familiar with this, head on to the [Setting Up](Setting Up) section to start using it.
 
 Profile server is a `GET` only server can serve pages with custom permalinks without the need to restart. The best use for this would be for your profile or a blog.
 
