@@ -2,7 +2,7 @@
 In Profile Server, a page is any document with content you want to serve.
 
 ## How to serve pages?
-To create a page, just create a markdown file. The markdown file needs some metadata to be served. These are the necessary metadata and the default value they take.
+To create a page, just create a markdown file (Only files with extension `md` are considered for page creation). The markdown file needs some metadata to be served. These are the necessary metadata and the default value they take.
 * `title`: The title of the page. Default: filename
 * `permalink`: The permanent link to the page. Default: relative path from `pages_diretory`
 * `date`: Date of publishing. Default: date of access
@@ -59,7 +59,7 @@ The response to `http://localhost:8080/<permalink>` will be in the following for
 ## Finding out where a path leads
 Hitting any valid URL which is not a page, but a part of the permalink to the page will show all the next steps available in the path.
 
-Consider the [example](### Sample Markdown file for page with custom meta data) shown above. The permalink for that page was `/somepath/somepage`. Now, hitting the url `http://localhost:8080/somepath` will show all the next steps available for that path.
+Consider the [example](#sample-markdown-file-for-page-with-custom-meta-data) shown above. The permalink for that page was `/somepath/somepage`. Now, hitting the url `http://localhost:8080/somepath` will show all the next steps available for that path.
 
 The response for `http://localhost:8080/somepath` will be 
 ```
@@ -79,3 +79,6 @@ To get all the base paths available, hit the url `http://localhost:8080/routes`.
     <list_of_all_base_paths>
 ]
 ```
+
+## Dynamicically updated pages
+When a page (or directory) is created, updated or deleted, the server will detect it and make the necessary changes to the URL routes without restart being necessary.
