@@ -1,4 +1,4 @@
-The profile is a yaml file with the following content:
+The profile file is a yaml file with the following content:
 ```
 name: "John Doe"
 avatar: "<url_to_avatar">
@@ -13,7 +13,7 @@ social_media:
 ```
 When the `avatar` field is ignored or left empty, Profile Server falls back to the [Gravatar](https://en.gravatar.com/) image.
 
-The the base URL i.e., `http://localhost:8080/` is hit, it returns the profile information and the navigation information in the following format
+The the base URL i.e., `http://localhost:8080/` is hit, it returns the profile information and the [navigation](https://github.com/BBloggsbott/ProfileServer/wiki/Navigation-File) information in the following format
 ```
 {
     "profile": {
