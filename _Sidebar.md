@@ -1,0 +1,1 @@
+Find the latest release [here](https://github.com/BBloggsbott/ProfileServer/releases).
