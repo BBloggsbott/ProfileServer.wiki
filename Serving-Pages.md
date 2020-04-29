@@ -80,5 +80,5 @@ To get all the base paths available, hit the url `http://localhost:8080/routes`.
 ]
 ```
 
-## Dynamicically updated pages
+## Auto-reload updated pages
 When a page (or directory) is created, updated or deleted, the server will detect it and make the necessary changes to the URL routes without restart being necessary.
