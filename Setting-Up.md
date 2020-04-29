@@ -26,4 +26,4 @@ In your `working_directory`, you must have one file called `settings.json` with 
 *`profile_image_size` - Used for the image size when using [Gravatar](https://en.gravatar.com/) image
 * `datetimeformat` - The date format used to parse the dates in your pages.
 
-The releases have a `sample_setup .zip` with all this already setup and ready to use.
+The releases have a `sample_setup.zip` with all this already setup and ready to use.
