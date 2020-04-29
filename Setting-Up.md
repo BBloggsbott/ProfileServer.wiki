@@ -1,4 +1,4 @@
-Setting up is very simple for Profile server. Download the latest jar from the releases tab. Move the jar file to any location in your drive. Let's call this location the `working_directory`.
+Setting up is very simple for Profile server. Download the latest jar from the [releases](https://github.com/BBloggsbott/ProfileServer/releases) tab. Move the jar file to any location in your drive. Let's call this location the `working_directory`.
 
 In your `working_directory`, you must have one file called `settings.json` with the following content.
 ```json
