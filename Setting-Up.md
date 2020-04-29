@@ -18,7 +18,7 @@ In your `working_directory`, you must have one file called `settings.json` with 
 ## Fields and their functionality
 * `base_directory` - This is the directory where all the necessary files and directories used by the Profile Server (except `settings.json`) exists. 
 * `data_directory` - This directory contains the `navigation_file` and `profile_file` exist. This path must be relative to `base_directory`
-* `files_directory` - This directory contains all the media files that you want to directly access from the server. More information on this in the `Serving Files` section. This path must be relative to `base_directory`
+* `files_directory` - This directory contains all the media files that you want to directly access from the server. More information on this in the [Serving Files](https://github.com/BBloggsbott/ProfileServer/wiki/Serving-Files) section. This path must be relative to `base_directory`
 * `pages_directory` - This directory contains all the pages (blog-like pages) you want to serve from the server. More information on this in the `Serving Pages` section. This path must be relative to `base_directory`
 * `profile_file` - This file holds information about the profile you want to server. More information on this in the `Profile File` section. This path must be relative to `data_directory`
 * `navigation_file` - This file holds information about the navigation panel you might want to use. More information on this in the `Navigation File` section. This path must be relative to `data_directory`
